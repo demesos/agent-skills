@@ -54,6 +54,20 @@ a continuation prompt so work can resume seamlessly in a new session.
 
 ---
 
+### xquik-x-data
+
+Build and review Xquik REST API, remote MCP, and webhook integrations for
+X data workflows. The skill requires agents to source-check Xquik's public
+docs, OpenAPI document, and MCP manifest before writing code or examples.
+
+**Triggers on:** Xquik API, Xquik MCP, Xquik webhooks, Xquik X data,
+source-backed Xquik integration
+
+Xquik is an independent third-party service. Not affiliated with X Corp.
+"Twitter" and "X" are trademarks of X Corp.
+
+---
+
 ## Related tools
 
 ### Chronicle – Time Keeper for Claude.ai
