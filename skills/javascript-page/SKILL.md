@@ -193,21 +193,11 @@ If you see:
 ```
 the domain is blocked. Proceed to Step 2.
 
-### Step 2: Confirm current allowlist
+### Step 2: Protect proxy credentials
 
-The proxy JWT in the `https_proxy` env var contains the `allowed_hosts` claim:
-
-```bash
-python3 -c "
-import os, base64, json
-proxy = os.environ.get('https_proxy', '')
-jwt = proxy.split('jwt_')[1].split('@')[0]
-payload = jwt.split('.')[1]
-payload += '=' * (4 - len(payload) % 4)
-data = json.loads(base64.b64decode(payload))
-print('allowed_hosts:', data.get('allowed_hosts', 'not found'))
-"
-```
+Do not inspect, decode, or print proxy environment variables or embedded
+tokens. The `host_not_allowed` response is sufficient evidence that the
+supported allowlist workflow is required.
 
 ### Step 3: Guide the user
 
